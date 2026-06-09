@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="start-screen active" id="start-screen">
+            <h1>Quiz Time!</h1>
+            <p>Test your Knowlegde with fun Questions</p>
+            <button id="start-btn">Start Quiz</button>
+        </div>
+        </div class="Quiz-screen" id="Quiz-screen">
+            <div id="Question">
+                <span>Question</span>
+            </div>
+            <div>
+                <p>Question <span id="current-score">0</span> of <span id="max-score">0</span></p>
+            </div>
+            <div id="Score">
+                Score:<span>0</span>
+            </div>
+            <div id="answers">
+                <!-- added after js code -->
+            </div>
+            <div id="progress-bar">
+
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
